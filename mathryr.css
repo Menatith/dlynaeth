@@ -1,0 +1,11 @@
+:is(.user-css, .user-css-included) {
+    .map-included {
+        background-color: #1d3b3d;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 7px black;
+    }
+
+    .light-box h4 {
+        text-align: center;
+    }
+}
